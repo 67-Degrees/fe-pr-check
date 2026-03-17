@@ -3,9 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AutoMart Dealership</title>
+  <title>AutoMart - Browse Vehicles</title>
+  <link rel="stylesheet" href="styles/vehicle-listing.css">
 </head>
 <body>
-  <h1>Welcome to AutoMart</h1>
+  <header class="site-header">
+    <img src="assets/logo.png" alt="AutoMart" class="logo">
+    <nav>
+      <a href="/">Home</a>
+      <a href="/inventory">Inventory</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="inventory-page">
+    <h1>Our Vehicles</h1>
+    <p class="results-count" id="resultsCount"></p>
+    <div class="vehicle-grid" id="vehicleGrid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>AutoMart Dealership | 42 Motor Lane, Birmingham B1 1AA | 01234 567 890</p>
+  </footer>
+
+  <div id="vehicleModal" class="modal" style="display:none">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-body">
+      <div class="modal-close" id="modalClose">&times;</div>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="js/vehicle-listing.js"></script>
 </body>
 </html>
